@@ -1,5 +1,13 @@
 -- 剧本杀预约与场次管理系统 数据库脚本
 -- MySQL 8.0 / utf8mb4
+-- 默认账号：
+--   管理员：admin / admin123
+--   用户：xiaoming / 123456
+--   用户：tingting / 123456
+
+-- 如果需要专用数据库用户，取消下面两行注释（MySQL 8.0 语法）：
+-- CREATE USER IF NOT EXISTS 'jubensha'@'localhost' IDENTIFIED BY 'jubensha123';
+-- GRANT ALL PRIVILEGES ON jubensha.* TO 'jubensha'@'localhost'; FLUSH PRIVILEGES;
 
 DROP DATABASE IF EXISTS jubensha;
 CREATE DATABASE jubensha DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
